@@ -1,3 +1,5 @@
+[![CI](https://github.com/Hazm-Almoallem/python-security-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Hazm-Almoallem/python-security-toolkit/actions/workflows/ci.yml)
+
 **Languages:** [English](README.md) | [العربية](README.ar.md)
 
 # Python Security Toolkit
