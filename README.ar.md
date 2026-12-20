@@ -1,3 +1,5 @@
+[![CI](https://github.com/Hazm-Almoallem/python-security-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Hazm-Almoallem/python-security-toolkit/actions/workflows/ci.yml)
+
 **اللغات:** [English](README.md) | [العربية](README.ar.md)
 
 # صندوق أدوات الأمان بلغة بايثون
