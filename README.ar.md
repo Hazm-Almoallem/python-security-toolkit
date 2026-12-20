@@ -18,6 +18,18 @@
 | فاحص المنافذ | `port_scanner.py` | فحص منافذ TCP باستخدام `socket` و`ThreadPoolExecutor` |
 | كاشف روابط التصيد | `phishing_url_checker.py` | فحص إرشادي دون اتصال لأنماط الروابط المشبوهة |
 
+## تجربة سريعة (Quick Start)
+
+```bash
+git clone https://github.com/Hazm-Almoallem/python-security-toolkit.git
+cd python-security-toolkit
+pip install -r requirements.txt
+
+# جرّب الأدوات:
+python secure_password_generator.py -l 20 -c 3
+python password_strength_checker.py --show-hash
+python phishing_url_checker.py "http://paypal-login-verify.xyz/account"
+python port_scanner.py 127.0.0.1
 ## المتطلبات
 
 - Python 3.9 أو أحدث
